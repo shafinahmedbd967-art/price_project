@@ -1,0 +1,4 @@
+data/
+alerts_to_check.csv
+.ipynb_checkpoints/
+.venv/
